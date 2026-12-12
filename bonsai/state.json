@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "a0de91b2e41f17bb",
   "planted": "2010-11-16",
-  "last_grown": "2026-12-10",
+  "last_grown": "2026-12-11",
   "trunk": {
     "height": 24,
     "girth": 5,
@@ -274,7 +274,7 @@
   "vitals": {
     "phase": "growing",
     "streak_days": 0,
-    "idle_days": 1,
+    "idle_days": 2,
     "commits_total": 351,
     "stars_total": 205,
     "public_repos": 22,
@@ -283,7 +283,7 @@
       "lang:C#": 0,
       "lang:C++": 0,
       "lang:HTML": 0,
-      "lang:JavaScript": 5,
+      "lang:JavaScript": 4,
       "lang:TypeScript": 0
     },
     "grew": {}
