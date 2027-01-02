@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "a0de91b2e41f17bb",
   "planted": "2010-11-16",
-  "last_grown": "2026-12-31",
+  "last_grown": "2027-01-01",
   "trunk": {
     "height": 24,
     "girth": 5,
@@ -163,6 +163,24 @@
       "R_kgDONt8w7w": 11,
       "R_kgDOPI6gWw": 2,
       "R_kgDOPZzuYQ": 18
+    },
+    "2026": {
+      "MDEwOlJlcG9zaXRvcnkzNTg5MjY4OTg=": 12,
+      "R_kgDOGaRPrQ": 7,
+      "R_kgDOHM3R0w": 1,
+      "R_kgDOHTCJFA": 21,
+      "R_kgDOHYYy6Q": 7,
+      "R_kgDOIAdnFA": 2,
+      "R_kgDOITVXhA": 1,
+      "R_kgDOK_65ng": 15,
+      "R_kgDONt8w7w": 10,
+      "R_kgDOPZzuYQ": 4,
+      "R_kgDOQ1wOEw": 24,
+      "R_kgDORyJBPQ": 3,
+      "R_kgDOSV2feQ": 16,
+      "R_kgDOSfOMYA": 3,
+      "R_kgDOSj45AQ": 5,
+      "R_kgDOVHCVxQ": 8
     }
   },
   "history": [
@@ -274,7 +292,7 @@
   "vitals": {
     "phase": "growing",
     "streak_days": 0,
-    "idle_days": 2,
+    "idle_days": 3,
     "commits_total": 356,
     "stars_total": 205,
     "public_repos": 22,
